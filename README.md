@@ -6,8 +6,10 @@ Dockerfile for [Groonga](https://groonga.org/) full text search engine.
 
 | Groonga | Distribution     | Tags                                 | Path                               |
 | ------- | ---------------- | ------------------------------------ | ---------------------------------- |
-| 16.2.0  | Debian GNU/Linux | 16.2.0-debian, latest-debian, latest | [debian/Dockerfile][16.2.0-debian] |
-| 16.2.0  | Debian GNU/Linux | 16.2.0-alpine, latest-alpine         | [alpine/Dockerfile][16.2.0-alpine] |
+| 16.2.1  | Debian GNU/Linux | 16.2.1-debian, latest-debian, latest | [debian/Dockerfile][16.2.1-debian] |
+| 16.2.1  | Debian GNU/Linux | 16.2.1-alpine, latest-alpine         | [alpine/Dockerfile][16.2.1-alpine] |
+| 16.2.0  | Debian GNU/Linux | 16.2.0-debian                        | [debian/Dockerfile][16.2.0-debian] |
+| 16.2.0  | Debian GNU/Linux | 16.2.0-alpine                        | [alpine/Dockerfile][16.2.0-alpine] |
 | 16.1.8  | Debian GNU/Linux | 16.1.8-debian                        | [debian/Dockerfile][16.1.8-debian] |
 | 16.1.8  | Debian GNU/Linux | 16.1.8-alpine                        | [alpine/Dockerfile][16.1.8-alpine] |
 | 16.1.5  | Debian GNU/Linux | 16.1.5-debian                        | [debian/Dockerfile][16.1.5-debian] |
@@ -438,6 +440,8 @@ docker run \
   groonga/groonga:latest-debian
 ```
 
+[16.2.1-debian]: https://github.com/groonga/docker/tree/16.2.1/debian/Dockerfile
+[16.2.1-alpine]: https://github.com/groonga/docker/tree/16.2.1/alpine/Dockerfile
 [16.2.0-debian]: https://github.com/groonga/docker/tree/16.2.0/debian/Dockerfile
 [16.2.0-alpine]: https://github.com/groonga/docker/tree/16.2.0/alpine/Dockerfile
 [16.1.8-debian]: https://github.com/groonga/docker/tree/16.1.8/debian/Dockerfile
